@@ -1,0 +1,290 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+:root {
+  --btn-flipkart-bgcolor: #ffe51f;
+  --btn-default-bgcolor: #f0f0f0;
+  --btn-padding: 8px 16px;
+  --btn-border-radius: 20px;
+  --text-dark: #212121;
+  --text-muted: #555;
+  --blue-accent: #2874f0;
+  --font: 'Inter', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font);
+}
+
+header {
+  width: 100%;
+  max-width: 1400px;
+  margin: 20px auto;
+  padding: 12px 24px;
+  background: #fff;
+}
+
+/* ---- Top row ---- */
+.header-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.nav-pills {
+  display: flex;
+  gap: 10px;
+}
+
+.pill {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: var(--btn-padding);
+  border: none;
+  border-radius: var(--btn-border-radius);
+  background: var(--btn-default-bgcolor);
+  font-family: var(--font);
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--text-dark);
+  cursor: pointer;
+}
+
+.pill-flipkart {
+  background: var(--btn-flipkart-bgcolor);
+}
+
+.top-right {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.location {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--text-dark);
+  cursor: pointer;
+}
+
+.location-text {
+  max-width: 220px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.header-middle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.search-bar {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid var(--blue-accent);
+  border-radius: 6px;
+  padding: 10px 14px;
+}
+
+.search-bar input {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 14px;
+  font-family: var(--font);
+}
+
+.bottom-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-dark);
+  white-space: nowrap;
+}
+
+.dropdown,
+.cart {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.chevron {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.header-bottom {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-dark);
+  white-space: nowrap;
+}
+
+.item-topic {
+  margin-top: 1rem;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: center;
+
+}
+
+.item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  size: 14px;
+}
+
+.main-content {
+  width: 100%;
+  max-width: 1400px;
+  margin: 20px auto;
+  padding: 12px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  bottom: auto;
+}
+
+.main-offer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  overflow-x: auto;
+  width: 100%;
+}
+
+.main-offer img {
+  height: 300px;
+  margin-top: 0;
+  padding: 0;
+}
+
+#listings-1 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  overflow-x: auto;
+  /* overflow-x: scroll; */
+
+}
+.listing-items{
+    min-width: 35%;
+    position: relative;
+}
+.listing-items p{
+  position: absolute;
+  color:white;
+  z-index:100;
+  bottom: 3px;
+  left: 20px;
+  padding: 3px;
+  font-weight: 800;
+}
+.listing-items img  {
+  flex: 0 0 auto;
+    border-radius: 20px;
+  width: 100%;
+
+}
+
+.lamp{
+  margin-top: auto;
+  height: auto;
+  width: 69px;
+}
+.hr{
+    border: 1.6px solid black;
+}
+footer{
+    background:#1f1f1f;
+    color:#fff;
+    padding:40px 60px;
+}
+
+.footer{
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:30px;
+}
+
+.column{
+    display:flex;
+    flex-direction:column;
+    min-width:120px;
+}
+
+.column h4{
+    color:#878787;
+    font-size:13px;
+    margin-bottom:18px;
+    text-transform:uppercase;
+    font-weight:500;
+}
+
+.column a{
+    text-decoration:none;
+    color:#fff;
+    font-size:14px;
+    margin-bottom:8px;
+    font-weight:600;
+}
+
+.column a:hover{
+    text-decoration:underline;
+}
+
+.address{
+    max-width:280px;
+}
+
+.address p{
+    font-size:14px;
+    line-height:1.6;
+    color:#fff;
+}
+
+.address span{
+    color:#2874f0;
+}
+
+.border{
+    border-left:1px solid #555;
+    padding-left:30px;
+}
+
+.social{
+    display:flex;
+    gap:18px;
+    margin-top:10px;
+}
+
+.social i{
+    font-size:20px;
+    cursor:pointer;
+}
